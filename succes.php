@@ -7,7 +7,7 @@
 </head>
 <body>
     <h1>Registered Successfully</h1>
-    <a href = "register.php">back to register</a><br><br>
+    <a href = "index.php">back to register</a><br><br>
     <a href = "viewresult.php">View all register</a>
 </body>
 </html>

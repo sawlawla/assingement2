@@ -56,7 +56,8 @@ $row = mysqli_fetch_assoc($result);
 
         <input type="submit" name="update" value="Update">
         <br><br>
-        <a href="viewresult.php">Back to Student List</a>
+        <a href="viewresult.php">Back to Student List</a><br><br>
+        <a href="index.php">Back to the Register</a>
     </form>
 </body>
 </html>

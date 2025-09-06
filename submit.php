@@ -11,13 +11,13 @@ if (isset($_POST['submit'])) {
     $address    = $_POST['address'];
 
     if ($id) {
-        // Update existing student
+        
         $sql = "UPDATE students_form 
                 SET name='$name', mobile_no='$mobile_no', email='$email', gender='$gender', department='$department', address='$address'
                 WHERE id=$id";
         $msg = "updated";
     } else {
-        // Insert new student
+        
         $sql = "INSERT INTO students_form (name, mobile_no, email, gender, department, address)
                 VALUES ('$name', '$mobile_no', '$email', '$gender', '$department', '$address')";
         $msg = "registered";

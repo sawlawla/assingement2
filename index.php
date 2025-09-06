@@ -65,7 +65,7 @@ if (isset($_GET['id']) && is_numeric($_GET['id'])) {
 
         <input type="submit" name="submit" value="<?php echo $id ? 'Update' : 'Register'; ?>">
         <br><br>
-        <a href="viewresult.php">View to Student List</a>
+        <a href="viewresult.php">View the Student List</a>
     </form>
 </body>
 </html>

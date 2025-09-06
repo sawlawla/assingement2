@@ -60,7 +60,7 @@ $result = mysqli_query($db, $sql);
         }
         ?>
     </table>
-    <a href = "register.php">Back to Register</a><br><br>
-   
+    <a href = "index.php">Back to Register</a><br><br>
+    
 </body>
 </html>
